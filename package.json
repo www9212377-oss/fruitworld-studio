@@ -1,7 +1,8 @@
+
 {
   "name": "fruitworld-studio",
   "version": "1.0.0",
-  "description": "FruitWorld Studio AI",
+  "description": "FruitWorld Studio",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
