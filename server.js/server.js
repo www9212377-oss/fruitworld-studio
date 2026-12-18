@@ -4,16 +4,20 @@ const path = require("path");
 
 const app = express();
 
+const root = path.join(__dirname, "..");
+
+app.use(express.static(path.join(root, "index.html")));
+
 app.get("/", (req, res) => {
-  res.sendFile(path.join(__dirname, "index.html"));
+  res.sendFile(path.join(root, "index.html", "index.html"));
 });
 
 app.get("/style.css", (req, res) => {
-  res.sendFile(path.join(__dirname, "style.css"));
+  res.sendFile(path.join(root, "style.css", "style.css"));
 });
 
 app.get("/script.js", (req, res) => {
-  res.sendFile(path.join(__dirname, "script.js"));
+  res.sendFile(path.join(root, "script.js", "script.js"));
 });
 
 const PORT = process.env.PORT || 3000;
